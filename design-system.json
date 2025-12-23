@@ -1,0 +1,184 @@
+{
+    "metadata": {
+        "name": "Neuro Forgr",
+        "version": "2.0.0",
+        "style": "Minimal / High-End / Organic",
+        "frameworks": [
+            "TailwindCSS",
+            "React/HTML",
+            "Next.js"
+        ]
+    },
+    "theme": {
+        "colors": {
+            "palette": {
+                "brand": {
+                    "beige": "#E6E1D6",
+                    "yellow": "#FBEF78",
+                    "green": "#98E8BA",
+                    "purple": "#E8D1FA"
+                },
+                "neutral": {
+                    "white": "#FFFFFF",
+                    "black": "#000000",
+                    "glass": "rgba(255, 255, 255, 0.5)"
+                },
+                "functional": {
+                    "success": "#22C55E",
+                    "error": "#EF4444",
+                    "border": "rgba(0, 0, 0, 0.05)",
+                    "borderHover": "rgba(0, 0, 0, 0.1)",
+                    "textMuted": "rgba(0, 0, 0, 0.4)",
+                    "textSubtle": "rgba(0, 0, 0, 0.6)"
+                }
+            },
+            "usage": {
+                "pageBackground": "var(--brand-beige) / #E6E1D6",
+                "cardBackground": "#FFFFFF",
+                "primaryAction": "var(--brand-yellow) / #FBEF78",
+                "textMain": "#000000"
+            }
+        },
+        "typography": {
+            "fontFamilies": {
+                "display": {
+                    "name": "Cabinet Grotesk",
+                    "weights": [
+                        500,
+                        700,
+                        800
+                    ],
+                    "usage": "Headings, Big Stats, Brand Logo"
+                },
+                "body": {
+                    "name": "General Sans",
+                    "weights": [
+                        400,
+                        500,
+                        600
+                    ],
+                    "usage": "UI elements, Body text, Navigation, Labels"
+                },
+                "mono": {
+                    "name": "DM Sans",
+                    "usage": "Data tables, specific numeric inputs"
+                }
+            },
+            "scale": {
+                "hero": {
+                    "size": "4rem - 6rem",
+                    "lineHeight": "0.9",
+                    "tracking": "-0.05em",
+                    "class": "text-5xl md:text-6xl lg:text-7xl tracking-tight"
+                },
+                "h1": {
+                    "size": "2.25rem",
+                    "class": "text-4xl font-display font-medium tracking-tight"
+                },
+                "h2": {
+                    "size": "1.875rem",
+                    "class": "text-3xl font-display font-medium tracking-tight"
+                },
+                "statLarge": {
+                    "size": "3.75rem",
+                    "class": "text-6xl font-display font-medium tracking-tight"
+                },
+                "label": {
+                    "size": "0.75rem",
+                    "transform": "uppercase",
+                    "tracking": "0.05em",
+                    "class": "text-xs font-semibold tracking-wide uppercase text-black/40"
+                }
+            }
+        },
+        "shape": {
+            "borderRadius": {
+                "ui": "12px",
+                "card": "30px",
+                "blob": "9999px",
+                "classes": {
+                    "button": "rounded-xl",
+                    "input": "rounded-xl",
+                    "card": "rounded-[30px]",
+                    "pill": "rounded-full"
+                }
+            },
+            "shadows": {
+                "minimal": "0 4px 40px rgba(0,0,0,0.03)",
+                "hover": "0 10px 40px rgba(0,0,0,0.08)"
+            }
+        },
+        "layout": {
+            "container": {
+                "maxWidth": "1600px",
+                "padding": {
+                    "mobile": "1rem",
+                    "desktop": "2.5rem"
+                }
+            },
+            "sidebar": {
+                "width": "280px",
+                "style": "floating / detached"
+            }
+        }
+    },
+    "components": {
+        "buttons": {
+            "primary": {
+                "bg": "bg-brandYellow",
+                "text": "text-black",
+                "hover": "hover:brightness-95",
+                "class": "h-14 px-8 rounded-xl font-medium text-lg flex items-center gap-2 shadow-sm transition-all"
+            },
+            "secondary": {
+                "bg": "bg-transparent",
+                "border": "border border-black/10",
+                "text": "text-black",
+                "hover": "hover:bg-black hover:text-white",
+                "class": "h-14 px-8 rounded-xl font-medium text-lg flex items-center gap-2 transition-all"
+            },
+            "icon": {
+                "class": "w-10 h-10 rounded-full bg-white border border-black/5 flex items-center justify-center hover:scale-105 transition-transform"
+            }
+        },
+        "cards": {
+            "statCard": {
+                "class": "bg-white p-8 rounded-[30px] shadow-minimal group hover:translate-y-[-2px] transition-all duration-300"
+            },
+            "contentCard": {
+                "class": "bg-white rounded-[30px] shadow-minimal overflow-hidden"
+            },
+            "glassPanel": {
+                "class": "bg-white/60 backdrop-blur-md border border-white/50 rounded-2xl"
+            }
+        },
+        "navigation": {
+            "sidebarLink": {
+                "default": "text-black/40 hover:text-black hover:bg-white/60",
+                "active": "bg-white text-black shadow-sm",
+                "baseClass": "flex items-center gap-4 px-4 py-4 rounded-xl transition-all duration-200 font-medium text-[16px]"
+            },
+            "tabs": {
+                "container": "flex items-center gap-10 border-b border-black/5 pb-1",
+                "item": "pb-4 border-b-2 text-lg font-medium px-1 transition-colors",
+                "active": "border-black text-black",
+                "inactive": "border-transparent text-black/40 hover:text-black"
+            }
+        },
+        "table": {
+            "header": "py-5 px-8 font-semibold text-black/50 text-xs uppercase tracking-wider bg-black/[0.02]",
+            "row": "border-b border-black/5 hover:bg-black/[0.01] transition-colors",
+            "cell": "py-5 px-8 text-sm font-medium"
+        },
+        "inputs": {
+            "text": {
+                "class": "px-4 py-3 bg-black/5 rounded-xl text-sm font-medium focus:outline-none focus:ring-1 focus:ring-black placeholder:text-black/30"
+            },
+            "toggle": {
+                "track": "bg-black/10 w-12 h-6 rounded-full",
+                "thumb": "bg-white w-6 h-6 rounded-full shadow-sm border-2 border-transparent",
+                "active": "bg-brandYellow"
+            }
+        }
+    }
+}
